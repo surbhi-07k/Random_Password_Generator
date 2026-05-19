@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Secure Password Manager</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- LEFT SECTION -->
+    <div class="generator-card">
+
+      <div class="heading">
+        <h1>Random Password Generator 🔐</h1>
+        <p>Create strong and secure passwords instantly.</p>
+      </div>
+
+      <!-- PASSWORD DISPLAY -->
+      <div class="password-display">
+
+        <input
+          type="text"
+          id="password"
+          placeholder="Generated password"
+          readonly
+        />
+
+        <button id="copyBtn">
+          <i class="fa-solid fa-copy"></i>
+        </button>
+
+      </div>
+
+      <!-- LENGTH -->
+      <div class="length-container">
+
+        <div class="length-header">
+          <label>Password Length</label>
+          <span id="lengthValue">12</span>
+        </div>
+
+        <input
+          type="range"
+          min="4"
+          max="50"
+          value="12"
+          id="lengthSlider"
+        />
+
+      </div>
+
+      <!-- OPTIONS -->
+      <div class="options">
+
+        <label class="option">
+          <input type="checkbox" id="uppercase" checked />
+          Uppercase Letters
+        </label>
+
+        <label class="option">
+          <input type="checkbox" id="lowercase" checked />
+          Lowercase Letters
+        </label>
+
+        <label class="option">
+          <input type="checkbox" id="numbers" checked />
+          Numbers
+        </label>
+
+        <label class="option">
+          <input type="checkbox" id="symbols" checked />
+          Special Characters
+        </label>
+
+      </div>
+
+      <!-- LABEL -->
+      <div class="input-group">
+        <label>Password Label</label>
+
+        <input
+          type="text"
+          id="labelInput"
+          placeholder="Example: Gmail, Bank, Instagram"
+        />
+      </div>
+
+      <!-- STRENGTH -->
+      <div class="strength-container">
+
+        <span>Password Strength</span>
+
+        <div class="strength-box">
+          <div id="strengthBar"></div>
+        </div>
+
+        <span id="strengthText">-</span>
+
+      </div>
+
+      <!-- BUTTONS -->
+      <div class="button-group">
+
+        <button id="generateBtn" class="primary-btn">
+          Generate Password
+        </button>
+
+        <button id="saveBtn" class="secondary-btn">
+          Save Password
+        </button>
+
+      </div>
+
+      <!-- ERROR -->
+      <p id="message"></p>
+
+    </div>
+
+    <!-- RIGHT SECTION -->
+    <div class="saved-card">
+
+      <div class="saved-header">
+
+        <div>
+          <h2>Saved Passwords</h2>
+          <p>Your stored secure passwords</p>
+        </div>
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search..."
+        />
+
+      </div>
+
+      <div id="savedPasswords"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
